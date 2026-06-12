@@ -39,6 +39,6 @@ Este projeto foi estruturado utilizando conceitos fundamentais de Programação 
 
 ---
 
-## 🧑‍💻 Autor / Autora
+## 🧑‍💻 Autoras
 * Yasmin Viturino - https://github.com/Purplesugar-HTML
 * Ana Lívia - https://github.com/jadepikuda
